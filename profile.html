@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Page</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Theme Toggle (Top Left) -->
+    <button class="theme-toggle" onclick="toggleTheme()">
+        🌙 / ☀️
+    </button>
+
+    <!-- Header -->
+    <header>
+        <h1>Robert Steven S. Santos</h1>
+        <p>Aspiring Web & Network App Developer</p>
+    </header>
+
+    <!-- About Section -->
+    <section class="animate about">
+        <img src="mypic1.JPG" alt="Profile Picture" class="profile-pic">
+        <h2>About Me</h2>
+        <p>
+            I am a Bachelor of Science in Information Technology (BSIT) student majoring in Web and Network Applications at Bataan Peninsula State University.
+            I have a strong interest in web development and continuously work on improving my technical skills in this field. 
+            I enjoy learning how websites are designed, developed, and function, and I find the process both challenging and rewarding.
+            Through my studies, I aim to deepen my understanding of web technologies and apply them to real-world applications.
+        </p>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="animate skills">
+        <h2>Skills</h2>
+        <ul>
+            <li><i class="fab fa-java"></i> Java</li>
+            <li><i class="fab fa-html5"></i> <i class="fab fa-css3-alt"></i> Basic HTML & CSS</li>
+            <li><i class="fab fa-js-square"></i> Basic JavaScript</li>
+            <li><i class="fab fa-csharp"></i> C# Programming</li>
+            <li>Problem Analyzing and Solving</li>
+        </ul>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="animate projects">
+        <h2>Projects / Experience</h2>
+        <div class="project-card" onclick="animateCard(this)">
+            <h3>Profile Website</h3>
+            <p>
+                Created a responsive personal profile website using HTML, CSS, and JavaScript.
+            </p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="animate contact">
+        <h2>Contact Me</h2>
+
+        <p>
+            <i class="fas fa-envelope icon"></i>
+            robertsantos0410@gmail.com
+        </p>
+
+        <p>
+            <i class="fas fa-phone icon"></i>
+            +63 962 082 3407
+        </p>
+
+        <div class="social-links">
+            <a href="https://www.facebook.com/roberttebteb.santos" target="_blank"><i class="fab fa-facebook icon"></i> Facebook</a>
+            <a href="https://www.instagram.com/stvn.zuno/" target="_blank"><i class="fab fa-instagram icon"></i> Instagram</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Robert Steven Santos</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
